@@ -31,7 +31,7 @@ vectors = []
 [dependencies]
 # libolm-compat is off: SOMBE never imports libolm pickles.
 vodozemac = { version = "=0.11.2", default-features = false, features = ["precomputed-tables"] }
-uniffi = "=0.32.2"
+uniffi = "=0.33.0"
 bs58 = "0.5.1"
 serde = { version = "1", features = ["derive"] }
 # preserve_order: the content JSON keeps its fields in the order PROTOCOL.md gives.
